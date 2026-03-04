@@ -1,0 +1,7 @@
+Task 2: Implementing the UDP Client
+
+The client should:
+•	Create a UDP socket
+•	Send a message to the server
+•	Receive a response from the server
+•	Print the response

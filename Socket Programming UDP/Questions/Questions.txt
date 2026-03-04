@@ -1,0 +1,16 @@
+Questions :
+
+1.	What happens if the client sends a message when the server is not running?
+
+	Answer : If the server is not running , therefore an error message will be displayed stating that the requested address is not found or valid. Consequently, the client will not receive any response.
+
+
+2.	How does UDP differ from TCP regarding reliability and order of messages?
+	
+	Answer : TCP is more reliable compared to UDP; and TCP has an ordered delivery model while there is no guarantee for messages in order using UDP. 
+
+
+3.	Modify the server to send a timestamp along with the response.
+
+
+4.	Implement error handling in both client and server.

@@ -1,0 +1,14 @@
+Task 3: Running the Experiment
+
+1.	Run the server first:
+o	Open a terminal and execute python udp_server.py
+o	The server will start listening for messages
+
+
+2.	Run the client:
+o	Open another terminal and execute python udp_client.py
+o	Observe the messages sent and received
+
+3.	Modify the client to send multiple messages and analyze the response.
+
+4.	Test sending data from different machines on the same network by changing SERVER_IP.

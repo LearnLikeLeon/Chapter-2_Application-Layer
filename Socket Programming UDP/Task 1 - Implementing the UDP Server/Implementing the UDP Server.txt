@@ -1,0 +1,18 @@
+Objective: Students will learn how to implement a simple UDP-based client-server communication system in Python. They will explore how data is sent and received over a network using the UDP protocol.
+
+Background: UDP (User Datagram Protocol) is a connectionless transport-layer protocol that allows applications to send messages without establishing a connection. Unlike TCP, UDP does not guarantee reliability, ordering, or error correction.
+
+Reference: Section 2.7.1 in Computer Networking: A Top-Down Approach, Seventh Edition by Kurose and Ross.
+
+Requirements:
+1.	Python 3 installed
+2.	Basic understanding of socket programming
+3.	Two machines or two terminals on the same machine
+
+Task 1: Implementing the UDP Server
+
+The server should:
+•	Create a UDP socket
+•	Bind it to a specific port
+•	Continuously listen for messages from clients
+•	Send a response back to the client
